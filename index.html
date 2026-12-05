@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ZeeConverter — simple, private and free online PDF tools and student calculators.">
+<meta name="theme-color" content="#101828">
+<title>ZeeConverter — Simple Tools. Smarter Work.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="ZeeConverter home"><span class="brand-mark">Z</span><span>Zee<span class="brand-light">Converter</span></span></a>
+  <nav class="nav"><a href="#tools">PDF Tools</a><a href="#student">Student Tools</a><a href="#how">How it works</a></nav>
+  <a class="nav-cta" href="#tools">Explore tools <span>↗</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="eyebrow"><span class="pulse"></span> YOUR EVERYDAY FILE TOOLKIT</div>
+    <h1>Make files work<br> <span>for you.</span></h1>
+    <p class="hero-copy">A cleaner, simpler way to manage PDFs and get everyday tasks done. No complicated steps. Just useful tools.</p>
+    <div class="hero-actions"><a class="primary-btn" href="#tools">Explore PDF tools <span>→</span></a><a class="text-btn" href="#how">See how it works <span>↗</span></a></div>
+    <div class="trust-row"><div class="avatar-stack"><i>Z</i><i>✓</i><i>PDF</i></div><span>Simple tools. Straightforward workflow.</span></div>
+  </div>
+  <div class="hero-visual">
+    <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+    <div class="file-card card-back"><div class="file-icon blue">DOC</div><div><b>Project brief</b><small>Word document</small></div><span class="dots">•••</span></div>
+    <div class="file-card card-front"><div class="file-icon red">PDF</div><div><b>Ready to share</b><small>Your files, simplified</small></div><span class="check">✓</span></div>
+    <div class="floating-chip"><span>✦</span> Quick & easy</div>
+    <div class="hero-orb"><span>Z</span></div>
+  </div>
+</section>
+
+<section class="quick-strip">
+  <div><span class="strip-icon">▤</span><b>PDF tools</b><small>Manage documents</small></div>
+  <div><span class="strip-icon violet">⌗</span><b>Student tools</b><small>Calculate with ease</small></div>
+  <div><span class="strip-icon green">◇</span><b>Easy workflow</b><small>Clear, simple steps</small></div>
+  <div><span class="strip-icon orange">◉</span><b>Privacy-minded</b><small>Local processing where possible</small></div>
+</section>
+
+<section class="section" id="tools">
+  <div class="section-head"><div><div class="eyebrow dark-eyebrow">DOCUMENT WORKSPACE</div><h2>PDF tools, <span>made simple.</span></h2><p>Choose a tool, add your files, and let ZeeConverter handle the busywork.</p></div><span class="section-count">01 / PDF TOOLS</span></div>
+  <div class="tool-grid">
+    <article class="tool-card featured" data-tool="merge"><div class="tool-top"><span class="tool-icon pink">▤</span><span class="tag">POPULAR</span></div><h3>Merge PDF</h3><p>Combine multiple PDF files into one document.</p><button class="tool-link" data-open="merge">Use tool <span>↗</span></button></article>
+    <article class="tool-card" data-tool="image"><div class="tool-top"><span class="tool-icon blue">▧</span><span class="tag soft">IMAGE</span></div><h3>JPG to PDF</h3><p>Turn your images into a neat PDF file.</p><button class="tool-link" data-open="image">Use tool <span>↗</span></button></article>
+    <article class="tool-card" data-tool="split"><div class="tool-top"><span class="tool-icon purple">⫶</span><span class="tag soft">PDF</span></div><h3>Split PDF</h3><p>Extract selected pages into a new PDF.</p><button class="tool-link" data-open="split">Use tool <span>↗</span></button></article>
+    <article class="tool-card" data-tool="rotate"><div class="tool-top"><span class="tool-icon amber">⟳</span><span class="tag soft">PDF</span></div><h3>Rotate PDF</h3><p>Rotate every page to the right orientation.</p><button class="tool-link" data-open="rotate">Use tool <span>↗</span></button></article>
+    <article class="tool-card" data-tool="text"><div class="tool-top"><span class="tool-icon green">T</span><span class="tag soft">CREATE</span></div><h3>Text to PDF</h3><p>Write or paste text and save it as a PDF.</p><button class="tool-link" data-open="text">Use tool <span>↗</span></button></article>
+  </div>
+  <div class="privacy-note"><span>✦</span><div><b>Your files stay in your browser for these tools.</b><small>Processing happens on your device using browser libraries. Avoid using public/shared devices for private documents.</small></div></div>
+</section>
+
+<section class="student-section" id="student">
+  <div class="section-head"><div><div class="eyebrow dark-eyebrow">STUDENT CORNER</div><h2>Little calculations. <span>Big relief.</span></h2><p>Quick calculators for common study and marks-related calculations.</p></div><span class="section-count">02 / STUDENT TOOLS</span></div>
+  <div class="student-grid">
+    <div class="calc-card"><div class="calc-title"><span class="tool-icon violet">⌗</span><div><h3>Percentage calculator</h3><p>Find what percentage one number is of another.</p></div></div><label>Obtained marks<input id="obtained" type="number" placeholder="e.g. 425"></label><label>Total marks<input id="total" type="number" placeholder="e.g. 550"></label><button class="calc-btn" id="percentBtn">Calculate percentage</button><div class="result" id="percentResult">Your result will appear here</div></div>
+    <div class="calc-card"><div class="calc-title"><span class="tool-icon blue">★</span><div><h3>GPA calculator</h3><p>Estimate a simple credit-hour weighted GPA.</p></div></div><div class="gpa-inputs" id="gpaRows"><div class="gpa-row"><input type="number" min="0" step="0.5" placeholder="Grade point" value="3.0"><input type="number" min="1" step="1" placeholder="Credit hours" value="3"></div><div class="gpa-row"><input type="number" min="0" step="0.5" placeholder="Grade point" value="3.3"><input type="number" min="1" step="1" placeholder="Credit hours" value="3"></div></div><div class="calc-actions"><button class="add-row" id="addRow">+ Add course</button><button class="calc-btn" id="gpaBtn">Calculate GPA</button></div><div class="result" id="gpaResult">Your estimated GPA will appear here</div><small class="fine-print">Use your university's official grade-point scale. This is an estimate, not an official transcript calculation.</small></div>
+  </div>
+</section>
+
+<section class="how-section" id="how"><div class="how-copy"><div class="eyebrow dark-eyebrow">NO LEARNING CURVE</div><h2>Three steps.<br><span>That's it.</span></h2><p>We keep the process straightforward so you can focus on the work that matters.</p></div><div class="steps"><div class="step"><span>01</span><div><b>Choose your tool</b><small>Pick the PDF or student tool you need.</small></div></div><div class="step"><span>02</span><div><b>Add your information</b><small>Select files or enter the numbers.</small></div></div><div class="step"><span>03</span><div><b>Get your result</b><small>Download your file or view your calculation.</small></div></div></div></section>
+
+<section class="bottom-cta"><div><div class="eyebrow">READY WHEN YOU ARE</div><h2>Make your next task<br>the easy one.</h2></div><a class="primary-btn light-btn" href="#tools">Start using tools <span>→</span></a></section>
+</main>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">Z</span><span>Zee<span class="brand-light">Converter</span></span></a><p>Simple tools for everyday work.</p><div class="footer-links"><a href="#tools">PDF tools</a><a href="#student">Student tools</a><a href="#how">How it works</a></div><small>© <span id="year"></span> ZeeConverter. Built to make everyday tasks simpler.</small></footer>
+
+<div class="modal" id="toolModal" aria-hidden="true"><div class="modal-backdrop" data-close></div><div class="modal-panel"><button class="modal-close" data-close aria-label="Close">×</button><div class="modal-kicker">ZEECONVERTER TOOL</div><h2 id="modalTitle">Merge PDF</h2><p id="modalDesc">Combine multiple PDF files into one document.</p><div id="toolBody"></div><div class="modal-status" id="modalStatus" aria-live="polite"></div></div></div>
+<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
